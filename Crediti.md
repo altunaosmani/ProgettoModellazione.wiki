@@ -19,12 +19,9 @@ Modifiche: convertite da SVG a PNG.
 - `libro_ardan.png`: [Book cover icon](https://game-icons.net/1x1/lorc/book-cover.html)
 - `libro_creature.png`: [Evil book icon](https://game-icons.net/1x1/lorc/evil-book.html)
 - `libro_madre.png`: [Book aura icon](https://game-icons.net/1x1/lorc/book-aura.html)
-
-*`mappa_lago.png`: [Treasure map icon](https://game-icons.net/1x1/lorc/treasure-map.html)
-
-*`pagine_diario.png`: [Bookmarklet icon](https://game-icons.net/1x1/lorc/bookmarklet.html)
-
-*`sigillo_custodi.png`: [Wax seal icon](https://game-icons.net/1x1/lorc/wax-seal.html)
+- `mappa_lago.png`: [Treasure map icon](https://game-icons.net/1x1/lorc/treasure-map.html)
+- `pagine_diario.png`: [Bookmarklet icon](https://game-icons.net/1x1/lorc/bookmarklet.html)
+- `sigillo_custodi.png`: [Wax seal icon](https://game-icons.net/1x1/lorc/wax-seal.html)
 
 ***
 
@@ -46,7 +43,7 @@ Modifiche: convertite da SVG a PNG.
 - `libro_custodi.png`: [Book pile icon](https://game-icons.net/1x1/delapouite/book-pile.html)
 - `libro_regni.png`: [Book cover icon](https://game-icons.net/1x1/delapouite/book-cover.html)
 - `segno_elara.png`: [Seven pointed star](https://game-icons.net/1x1/delapouite/seven-pointed-star.html)
-* `stoffa_blu.png`: [Rolled cloth icon](https://game-icons.net/1x1/delapouite/rolled-cloth.html)
+- `stoffa_blu.png`: [Rolled cloth icon](https://game-icons.net/1x1/delapouite/rolled-cloth.html)
 
 ***
 
