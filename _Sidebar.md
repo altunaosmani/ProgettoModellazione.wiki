@@ -7,5 +7,5 @@ The Lost Elf
 * [Dati e persistenza](https://github.com/altunaosmani/ProgettoModellazione/wiki/4-%E2%80%90-Dati-e-persistenza)
 * [Estendere il gioco](https://github.com/altunaosmani/ProgettoModellazione/wiki/5-%E2%80%90-Estendere-il-gioco)
 * [Uso dell'AI](https://github.com/altunaosmani/ProgettoModellazione/wiki/6-%E2%80%90-Uso-dell'AI)
-* [Crediti](https://github.com/altunaosmani/ProgettoModellazione)
+* [Crediti](https://github.com/altunaosmani/ProgettoModellazione/wiki/Crediti)
 
