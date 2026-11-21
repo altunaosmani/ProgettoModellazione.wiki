@@ -1,4 +1,6 @@
-**The Lost Elf** è un gioco di ruolo testuale-grafico in Java 25 e JavaFX. Eren, giovane elfo del villaggio di Tanusha, segue le tracce della madre Elara attraverso tre livelli: la Foresta dei Sussurri, il Castello di Ardan e il Lago degli Specchi.
+**The Lost Elf** è un gioco di ruolo testuale-grafico in Java 25 e JavaFX. 
+
+Eren, giovane elfo del villaggio di Tanusha, segue le tracce della madre Elara attraverso tre livelli: la Foresta dei Sussurri, il Castello di Ardan e il Lago degli Specchi.
 
 Progetto per Metodologie di Programmazione, AA 2025/26. Package base: `it.unicam.cs.mpgc.rpg130579`.
 
