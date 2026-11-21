@@ -18,6 +18,8 @@ Progetto per Metodologie di Programmazione, AA 2025/26. Package base: `it.unicam
 
 6. Uso dell'AI
 
+7. Crediti
+
 
 **Esecuzione**
 ```
