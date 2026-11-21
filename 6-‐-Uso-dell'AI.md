@@ -17,7 +17,7 @@
 **Gemini**
 
 * Suggerimenti sulla struttura dei package.
-* Stesura dei javadoc, che è stata rivista per descrivere il comportamento reale del codice.
+* Stesura dei javadoc, revisionati per descrivere il comportamento reale del codice
 * Responsabilità
 
 ***
