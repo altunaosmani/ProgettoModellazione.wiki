@@ -53,7 +53,9 @@ Interface Segregation.
 
 Anche gli oggetti espongono capacità separate: `MechanismKey` per le chiavi e `AttributeModifier` per i bonus.
 
-**Dependency Inversion**. `DefaultGameController` dipende solo da astrazioni: `GamePersistence`, `ViewMapper`, `StatsTracker`, oltre al fornitore di partite. La UI dipende da `GameController` e `ImageProvider`. Le classi concrete vengono scelte in un solo punto, `Main`.
+**Dependency Inversion**
+
+`DefaultGameController` dipende solo da astrazioni: `GamePersistence`, `ViewMapper`, `StatsTracker`, oltre al fornitore di partite. La UI dipende da `GameController` e `ImageProvider`. Le classi concrete vengono scelte in un solo punto, `Main`.
 
 ***
 
