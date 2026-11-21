@@ -55,9 +55,10 @@ Le sottoclassi rispettano il contratto della base: `NPC` e `QuestNPC`, `Item` e 
 
 Anche gli oggetti espongono capacità separate: `MechanismKey` per le chiavi e `AttributeModifier` per i bonus.
 
-**Dependency Inversion**
+**Dependency Inversion** 
 
-`DefaultGameController` dipende solo da astrazioni: `GamePersistence`, `ViewMapper`, `StatsTracker`, oltre al fornitore di partite. La UI dipende da `GameController` e `ImageProvider`. Le classi concrete vengono scelte in un solo punto, `Main`.
+Le dipendenze sostituibili di `DefaultGameController`(`GamePersistence`, `ViewMapper`, `StatsTracker`, fornitore di partite) sono iniettate come
+astrazioni nel costruttore completo. `GameManager` e `DialogueFlow` sono invece creatiinternamente, perché sono legati alla partita in corso; il costruttore di comodo usa le implementazioni predefinite. La UI dipende solo da `GameController` e `ImageProvider`; le classi concrete sono scelte in `Main`.
 
 ***
 
