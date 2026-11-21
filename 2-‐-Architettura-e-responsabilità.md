@@ -43,12 +43,14 @@ Ogni classe ha un compito preciso:
 **Open/Closed**
 
 Il comportamento si estende aggiungendo classi, senza modificare quelle esistenti. 
-I punti di estensione sono `Puzzle`, `Condition`, `DialogueEffect`, `UnlockCondition`, `LevelBuilder`, `SaveRepository`, `SaveContributor` e `ImageProvider` (vedi Estendere il gioco).
+I punti di estensione sono `Puzzle`, `Condition`, `DialogueEffect`, `UnlockCondition`, `LevelBuilder`, `SaveRepository`, `SaveContributor` e `ImageProvider` (vedi [Estendere il gioco](https://github.com/altunaosmani/ProgettoModellazione/wiki/5-%E2%80%90-Estendere-il-gioco)).
 
 **Liskov Substitution**
  
 Le sottoclassi rispettano il contratto della base: `NPC` e `QuestNPC`, `Item` e i suoi derivati, le diverse implementazioni di `Puzzle`, `Condition` e `UnlockCondition`.
-Interface Segregation.
+
+**Interface Segregation**
+
  `GameController` è la somma di cinque interfacce piccole: `ExplorationController`, `DialogueController`, `ProgressController`, `PersistenceController` e `CharacterController`. Le finestre dei dialoghi dipendono solo da `DialogueController`. 
 
 Anche gli oggetti espongono capacità separate: `MechanismKey` per le chiavi e `AttributeModifier` per i bonus.
@@ -62,6 +64,7 @@ Anche gli oggetti espongono capacità separate: `MechanismKey` per le chiavi e `
 **Scelte di progetto da conoscere**
 
 **DTO duplicati** 
+
 `IntroScreen` ed `EndingScreen` (nel modello) hanno un gemello in `IntroView` ed `EndingView` (nella vista). È voluto: il modello non deve dipendere dal package `view`, e il mapper fa da traduttore.
 
 **Campi statici in `GameApp`**
