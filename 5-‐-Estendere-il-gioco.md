@@ -1,4 +1,4 @@
-Ogni estensione si fa aggiungendo classi, senza modificare quelle esistenti.
+Quasi ogni estensione si fa aggiungendo classi; l'unico codice esistente da toccare sono i punti di registrazione (`GameFactory`, `StoryEndings`, `Main`).
 
 ***
 
