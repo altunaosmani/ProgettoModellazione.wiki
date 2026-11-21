@@ -43,6 +43,7 @@ Modifiche: convertite da SVG a PNG.
 - `libro_custodi.png`: [Book pile icon](https://game-icons.net/1x1/delapouite/book-pile.html)
 - `libro_regni.png`: [Book cover icon](https://game-icons.net/1x1/delapouite/book-cover.html)
 - `segno_elara.png`: [Seven pointed star](https://game-icons.net/1x1/delapouite/seven-pointed-star.html)
+
 -`stoffa_blu.png`: [Rolled cloth icon](https://game-icons.net/1x1/delapouite/rolled-cloth.html)
 
 ***
