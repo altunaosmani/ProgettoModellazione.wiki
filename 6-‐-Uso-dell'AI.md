@@ -20,5 +20,6 @@
 * Stesura dei javadoc, che è stata rivista per descrivere il comportamento reale del codice.
 * Responsabilità
 
+***
 
 Tutto il codice è stato scritto, rivisto, compreso e adattato da me. Per ogni uso dell'AI, il risultato è stato prima verificato e poi inserito nel progetto.
